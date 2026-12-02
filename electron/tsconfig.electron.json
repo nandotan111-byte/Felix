@@ -1,0 +1,23 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "CommonJS",
+    "rewriteRelativeImportExtensions": true,
+    "types": ["node"],
+    "outDir": "../dist-electron",
+    "rootDir": "..",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "resolveJsonModule": true,
+    "forceConsistentCasingInFileNames": true
+  },
+  "include": [
+    "./main.ts",
+    "./preload.ts",
+    "../src/database/sqliteDatabase.ts",
+    "../src/utils/types.ts",
+    "../src/utils/dateTime.ts",
+    "../src/utils/urlValidator.ts"
+  ]
+}

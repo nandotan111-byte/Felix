@@ -1,0 +1,6 @@
+{
+  "name": "Felix Office Assistant",
+  "description": "Personal corporate desktop office dashboard for Felix at PT. Samudera Berlian Intan, built for Windows Electron & SQLite.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
